@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — My E-Commerce</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-brand">MyStore</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+  </header>
+
+  <main class="page container">
+    <section class="content-card">
+      <h1>Contact Us</h1>
+      <p>If you have questions, drop a message — we'll reply soon.</p>
+
+      <form id="contactForm" class="contact-form" onsubmit="event.preventDefault(); alert('Message sent (demo).');">
+        <label>Name
+          <input type="text" id="cname" required />
+        </label>
+        <label>Email
+          <input type="email" id="cemail" required />
+        </label>
+        <label>Message
+          <textarea id="cmsg" rows="5" required></textarea>
+        </label>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+
+      <div class="contact-info">
+        <p><strong>Email:</strong> support@example.com</p>
+        <p><strong>Phone:</strong> +91 98765 43210</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <small>© 2025 MyStore</small>
+  </footer>
+</body>
+</html>

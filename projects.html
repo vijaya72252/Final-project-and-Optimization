@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Products — My E-Commerce</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-brand">MyStore</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html" class="active">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="page container products-page">
+    <aside class="panel filters">
+      <h3>Search</h3>
+      <input id="searchInput" placeholder="Search products..." />
+
+      <h3>Category</h3>
+      <div id="categoryFilter" class="category-list"></div>
+
+      <h3>Price Range (₹)</h3>
+      <div class="range-row">
+        <input id="minPrice" type="number" placeholder="Min" />
+        <input id="maxPrice" type="number" placeholder="Max" />
+      </div>
+
+      <h3>Min Rating</h3>
+      <select id="minRating">
+        <option value="0">Any</option>
+        <option value="1">1+</option>
+        <option value="2">2+</option>
+        <option value="3">3+</option>
+        <option value="4">4+</option>
+      </select>
+
+      <button id="clearFilters" class="btn">Clear Filters</button>
+    </aside>
+
+    <section class="panel products-area">
+      <div class="products-header">
+        <div id="productCount">0 products</div>
+        <div class="controls">
+          <label>
+            Sort
+            <select id="sortSelect">
+              <option value="relevance">Relevance</option>
+              <option value="price-asc">Price: Low → High</option>
+              <option value="price-desc">Price: High → Low</option>
+              <option value="rating-desc">Rating: High → Low</option>
+              <option value="title-asc">Name A → Z</option>
+            </select>
+          </label>
+          <label>
+            Per page
+            <select id="perPage">
+              <option>6</option>
+              <option>8</option>
+              <option>12</option>
+            </select>
+          </label>
+        </div>
+      </div>
+
+      <div id="productGrid" class="grid" aria-live="polite"></div>
+
+      <div id="pagination" class="pagination"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
